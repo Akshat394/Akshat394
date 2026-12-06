@@ -7,21 +7,7 @@
 <br/>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/akshat-trived1/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=FF4500" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:akshattrivedi394@gmail.com">
-    <img src="https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=FAFAFA" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://leetcode.com/u/cannister2k22/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-18181B?style=flat-square&logo=leetcode&logoColor=FAFAFA" alt="LeetCode" />
-  </a>
-  &nbsp;
-  <a href="https://www.hackerrank.com/profile/2201640130012_IT" target="_blank">
-    <img src="https://img.shields.io/badge/HackerRank-18181B?style=flat-square&logo=hackerrank&logoColor=FAFAFA" alt="HackerRank" />
-  </a>
+  <a href="https://www.linkedin.com/in/akshat-trived1/"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=FF4500" alt="LinkedIn" /></a>&nbsp;<a href="mailto:akshattrivedi394@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=FAFAFA" alt="Email" /></a>&nbsp;<a href="https://leetcode.com/u/cannister2k22/"><img src="https://img.shields.io/badge/LeetCode-18181B?style=flat-square&logo=leetcode&logoColor=FAFAFA" alt="LeetCode" /></a>&nbsp;<a href="https://www.hackerrank.com/profile/2201640130012_IT"><img src="https://img.shields.io/badge/HackerRank-18181B?style=flat-square&logo=hackerrank&logoColor=FAFAFA" alt="HackerRank" /></a>
 </div>
 
 <br/>
@@ -96,25 +82,13 @@
 ### Selected Work
 
 <div align="center">
-  <a href="https://github.com/Akshat394/FlamEdge" target="_blank">
-    <img src="./assets/work-01.svg" width="32.5%" alt="FlamEdge" />
-  </a>
-  <a href="https://github.com/Akshat394/AI-AVATAR-PORTFOLIO" target="_blank">
-    <img src="./assets/work-02.svg" width="32.5%" alt="AI-Avatar Portfolio" />
-  </a>
-  <a href="https://github.com/Akshat394/DEEPFAKE-DETECTOR" target="_blank">
-    <img src="./assets/work-03.svg" width="32.5%" alt="Deepfake Detector" />
-  </a>
+  <a href="https://github.com/Akshat394/FlamEdge"><img src="./assets/work-01.svg" width="32.5%" alt="FlamEdge" /></a>
+  <a href="https://github.com/Akshat394/AI-AVATAR-PORTFOLIO"><img src="./assets/work-02.svg" width="32.5%" alt="AI-Avatar Portfolio" /></a>
+  <a href="https://github.com/Akshat394/DEEPFAKE-DETECTOR"><img src="./assets/work-03.svg" width="32.5%" alt="Deepfake Detector" /></a>
   <br/>
-  <a href="https://github.com/Akshat394/Smart-Retail-360" target="_blank">
-    <img src="./assets/work-04.svg" width="32.5%" alt="SmartRetail360" />
-  </a>
-  <a href="https://github.com/Akshat394" target="_blank">
-    <img src="./assets/work-05.svg" width="32.5%" alt="BLT-CNN Hybrid Fusion" />
-  </a>
-  <a href="https://github.com/Akshat394/resume-gpt" target="_blank">
-    <img src="./assets/work-06.svg" width="32.5%" alt="ResumeGPT" />
-  </a>
+  <a href="https://github.com/Akshat394/Smart-Retail-360"><img src="./assets/work-04.svg" width="32.5%" alt="SmartRetail360" /></a>
+  <a href="https://github.com/Akshat394"><img src="./assets/work-05.svg" width="32.5%" alt="BLT-CNN Hybrid Fusion" /></a>
+  <a href="https://github.com/Akshat394/resume-gpt"><img src="./assets/work-06.svg" width="32.5%" alt="ResumeGPT" /></a>
 </div>
 
 <p align="center">
