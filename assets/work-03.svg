@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 190" width="386" height="190" fill="none">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="385" height="189" rx="10" fill="#09090B" stroke="#27272A" stroke-width="1"/>
+  <text x="24" y="34" fill="#FF4500" font-size="10" letter-spacing="1.2" class="mono">03  VISION &amp; SECURITY · 98% F1</text>
+  <text x="362" y="34" text-anchor="end" fill="#71717A" font-size="10" class="mono">REPO ↗</text>
+  <text x="24" y="64" fill="#FAFAFA" font-size="17" font-weight="600" class="sans">Deepfake Detector</text>
+  <text x="24" y="90" fill="#A1A1AA" font-size="12.5" class="sans">Dual-path deepfake detection combining ASCII</text>
+  <text x="24" y="109" fill="#A1A1AA" font-size="12.5" class="sans">preprocessing and temporal fusion inference.</text>
+  <line x1="24" y1="142" x2="362" y2="142" stroke="#18181B" stroke-width="1"/>
+  <text x="24" y="166" fill="#71717A" font-size="10.5" class="mono">Python  ·  Computer Vision  ·  Temporal Fusion</text>
+</svg>

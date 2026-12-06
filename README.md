@@ -96,19 +96,35 @@
 ### Selected Work
 
 <div align="center">
-  <img src="./assets/selected-work.svg" width="100%" alt="Selected Work — FlamEdge, AI-Avatar Portfolio, Deepfake Detector, SmartRetail360, BLT-CNN, ResumeGPT" />
+  <a href="https://github.com/Akshat394/FlamEdge" target="_blank">
+    <img src="./assets/work-01.svg" width="32.5%" alt="FlamEdge" />
+  </a>
+  <a href="https://github.com/Akshat394/AI-AVATAR-PORTFOLIO" target="_blank">
+    <img src="./assets/work-02.svg" width="32.5%" alt="AI-Avatar Portfolio" />
+  </a>
+  <a href="https://github.com/Akshat394/DEEPFAKE-DETECTOR" target="_blank">
+    <img src="./assets/work-03.svg" width="32.5%" alt="Deepfake Detector" />
+  </a>
+  <br/>
+  <a href="https://github.com/Akshat394/Smart-Retail-360" target="_blank">
+    <img src="./assets/work-04.svg" width="32.5%" alt="SmartRetail360" />
+  </a>
+  <a href="https://github.com/Akshat394" target="_blank">
+    <img src="./assets/work-05.svg" width="32.5%" alt="BLT-CNN Hybrid Fusion" />
+  </a>
+  <a href="https://github.com/Akshat394/resume-gpt" target="_blank">
+    <img src="./assets/work-06.svg" width="32.5%" alt="ResumeGPT" />
+  </a>
 </div>
 
 <p align="center">
   <sub>
-    <b>Repositories &amp; Live Demos:</b> &nbsp;
-    <a href="https://github.com/Akshat394/FlamEdge">FlamEdge</a> ·
-    <a href="https://github.com/Akshat394/AI-AVATAR-PORTFOLIO">AI-Avatar Portfolio</a> ·
-    <a href="https://github.com/Akshat394/DEEPFAKE-DETECTOR">Deepfake Detector</a> (<a href="https://ascii-deepfake-detection.netlify.app/">Live</a>) ·
-    <a href="https://github.com/Akshat394/resume-gpt">ResumeGPT</a> (<a href="https://resume-gpt-rosy.vercel.app/">Live</a>) ·
-    <a href="https://github.com/Akshat394/Pulsesenti_sentiment_analysis_dashboard">Pulsesenti</a> (<a href="https://pulsesenti-realtime-sentiment.netlify.app/">Live</a>) ·
-    <a href="https://github.com/Akshat394/PSIT-VIRTUAL-LABS">PSIT Virtual Labs</a> (<a href="https://psit-virtual-labs.netlify.app/">Live</a>) ·
-    <a href="https://github.com/Akshat394/p2p-book-exchange-app">P2P Book Exchange</a> (<a href="https://p2p-book-exchange.vercel.app/">Live</a>)
+    <b>Live Deployments &amp; Archive:</b> &nbsp;
+    <a href="https://ascii-deepfake-detection.netlify.app/">Deepfake Detector</a> ·
+    <a href="https://resume-gpt-rosy.vercel.app/">ResumeGPT</a> ·
+    <a href="https://pulsesenti-realtime-sentiment.netlify.app/">Pulsesenti</a> (<a href="https://github.com/Akshat394/Pulsesenti_sentiment_analysis_dashboard">Repo</a>) ·
+    <a href="https://psit-virtual-labs.netlify.app/">PSIT Virtual Labs</a> (<a href="https://github.com/Akshat394/PSIT-VIRTUAL-LABS">Repo</a>) ·
+    <a href="https://p2p-book-exchange.vercel.app/">P2P Book Exchange</a> (<a href="https://github.com/Akshat394/p2p-book-exchange-app">Repo</a>)
   </sub>
 </p>
 
