@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" fill="none">
+  <defs>
+    <linearGradient id="div-grad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#34D399" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes shimmer {
+        0%, 100% { opacity: 0.45; transform: scaleX(0.92); }
+        50% { opacity: 1; transform: scaleX(1.06); }
+      }
+      .center-node { transform-origin: 600px 14px; animation: shimmer 3.6s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="40" y="13.5" width="1120" height="1" fill="url(#div-grad)"/>
+  <g class="center-node">
+    <rect x="576" y="12.5" width="48" height="3" rx="1.5" fill="#38BDF8"/>
+    <circle cx="600" cy="14" r="4" fill="#0B1222" stroke="#818CF8" stroke-width="1.5"/>
+  </g>
+</svg>
