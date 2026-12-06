@@ -91,17 +91,6 @@
   <a href="https://github.com/Akshat394/resume-gpt"><img src="./assets/work-06.svg" width="32.5%" alt="ResumeGPT" /></a>
 </div>
 
-<p align="center">
-  <sub>
-    <b>Live Deployments &amp; Archive:</b> &nbsp;
-    <a href="https://ascii-deepfake-detection.netlify.app/">Deepfake Detector</a> ·
-    <a href="https://resume-gpt-rosy.vercel.app/">ResumeGPT</a> ·
-    <a href="https://pulsesenti-realtime-sentiment.netlify.app/">Pulsesenti</a> (<a href="https://github.com/Akshat394/Pulsesenti_sentiment_analysis_dashboard">Repo</a>) ·
-    <a href="https://psit-virtual-labs.netlify.app/">PSIT Virtual Labs</a> (<a href="https://github.com/Akshat394/PSIT-VIRTUAL-LABS">Repo</a>) ·
-    <a href="https://p2p-book-exchange.vercel.app/">P2P Book Exchange</a> (<a href="https://github.com/Akshat394/p2p-book-exchange-app">Repo</a>)
-  </sub>
-</p>
-
 <br/>
 
 ### Timeline
