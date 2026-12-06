@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" fill="none">
+  <defs>
+    <clipPath id="tl-clip">
+      <rect x="0.5" y="0.5" width="1199" height="249" rx="12"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#tl-clip)">
+    <rect x="0" y="0" width="1200" height="250" fill="#09090B"/>
+
+    <!-- Top Strip -->
+    <line x1="0" y1="48" x2="1200" y2="48" stroke="#27272A" stroke-width="1"/>
+    <text x="36" y="29" fill="#A1A1AA" font-size="11" font-weight="600" letter-spacing="1.4" class="mono">CHRONOLOGY  //  2022 — 2026</text>
+    <text x="1164" y="29" text-anchor="end" fill="#52525B" font-size="11" letter-spacing="1" class="mono">MILESTONES</text>
+
+    <!-- Horizontal Timeline Spine -->
+    <line x1="76" y1="148" x2="1124" y2="148" stroke="#27272A" stroke-width="1.5"/>
+    <line x1="910" y1="148" x2="1080" y2="148" stroke="#FF4500" stroke-width="1.5"/>
+
+    <!-- 2022 (Top Callout) -->
+    <line x1="120" y1="112" x2="120" y2="148" stroke="#3F3F46" stroke-width="1"/>
+    <circle cx="120" cy="148" r="4" fill="#09090B" stroke="#71717A" stroke-width="1.6"/>
+    <text x="120" y="172" text-anchor="middle" fill="#71717A" font-size="11" font-weight="600" class="mono">2022</text>
+    <text x="120" y="86" text-anchor="middle" fill="#E4E4E7" font-size="13" font-weight="600" class="sans">Air CTRL</text>
+    <text x="120" y="103" text-anchor="middle" fill="#71717A" font-size="11" class="sans">Gesture CNN + Flask</text>
+
+    <!-- 2023 (Bottom Callout) -->
+    <line x1="360" y1="148" x2="360" y2="184" stroke="#3F3F46" stroke-width="1"/>
+    <circle cx="360" cy="148" r="4" fill="#09090B" stroke="#71717A" stroke-width="1.6"/>
+    <text x="360" y="132" text-anchor="middle" fill="#71717A" font-size="11" font-weight="600" class="mono">2023</text>
+    <text x="360" y="204" text-anchor="middle" fill="#E4E4E7" font-size="13" font-weight="600" class="sans">FairPlay</text>
+    <text x="360" y="221" text-anchor="middle" fill="#71717A" font-size="11" class="sans">Sports Hackathon Launch</text>
+
+    <!-- 2024 (Top Callout) -->
+    <line x1="600" y1="112" x2="600" y2="148" stroke="#3F3F46" stroke-width="1"/>
+    <circle cx="600" cy="148" r="4" fill="#09090B" stroke="#A1A1AA" stroke-width="1.6"/>
+    <text x="600" y="172" text-anchor="middle" fill="#A1A1AA" font-size="11" font-weight="600" class="mono">2024</text>
+    <text x="600" y="86" text-anchor="middle" fill="#FAFAFA" font-size="13" font-weight="600" class="sans">Deepfake Detection</text>
+    <text x="600" y="103" text-anchor="middle" fill="#71717A" font-size="11" class="sans">ASCII Dual-Path · 98% F1</text>
+
+    <!-- 2025 (Bottom Callout) -->
+    <line x1="840" y1="148" x2="840" y2="184" stroke="#3F3F46" stroke-width="1"/>
+    <circle cx="840" cy="148" r="4" fill="#09090B" stroke="#A1A1AA" stroke-width="1.6"/>
+    <text x="840" y="132" text-anchor="middle" fill="#A1A1AA" font-size="11" font-weight="600" class="mono">2025</text>
+    <text x="840" y="204" text-anchor="middle" fill="#FAFAFA" font-size="13" font-weight="600" class="sans">ResumeGPT &amp; SmartCity360</text>
+    <text x="840" y="221" text-anchor="middle" fill="#71717A" font-size="11" class="sans">LLMs · Hadoop · Spark · MongoDB</text>
+
+    <!-- 2026 (Top Callout - Active Vermilion) -->
+    <line x1="1080" y1="112" x2="1080" y2="148" stroke="#FF4500" stroke-width="1.2"/>
+    <circle cx="1080" cy="148" r="5" fill="#FF4500"/>
+    <text x="1080" y="172" text-anchor="middle" fill="#FF4500" font-size="11" font-weight="700" class="mono">2026</text>
+    <text x="1080" y="86" text-anchor="middle" fill="#FAFAFA" font-size="13.5" font-weight="700" class="sans">AI Engineer (R&amp;D) @ Flam</text>
+    <text x="1080" y="103" text-anchor="middle" fill="#A1A1AA" font-size="11" class="sans">3DGS · 4D · C++/OpenCV · XR</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="249" rx="12" stroke="#27272A" stroke-width="1"/>
+</svg>

@@ -95,27 +95,30 @@
 
 ### Selected Work
 
-| Project | Domain | Summary | Links |
-| :--- | :--- | :--- | :--- |
-| **SmartRetail360** | Applied AI · Supply Chain | Real-time demand forecasting & carbon-aware routing | — |
-| **BLT-CNN Research** | Bio-ML · Hybrid Fusion | Hybrid fusion architecture for antibiotic resistance prediction | — |
-| **Deepfake Detector** | Computer Vision | ASCII-optimized deepfake detection system (`98% F1`) | [Live](https://ascii-deepfake-detection.netlify.app/) · [Code](https://github.com/Akshat394/DEEPFAKE-DETECTOR) |
-| **ResumeGPT** | Generative AI · LLMs | Resume generation & analysis powered by Gemini and OpenAI | [Live](https://resume-gpt-rosy.vercel.app/) · [Code](https://github.com/Akshat394/resume-gpt) |
-| **Sentiment AI Anomaly** | NLP · Real-Time | Real-time sentiment analysis and anomaly detection dashboard | [Live](https://pulsesenti-realtime-sentiment.netlify.app/) · [Code](https://github.com/Akshat394/Pulsesenti_sentiment_analysis_dashboard) |
-| **PSIT Virtual LABS** | EdTech · Full-Stack | Interactive virtual laboratory platform for PSIT students | [Live](https://psit-virtual-labs.netlify.app/) · [Code](https://github.com/Akshat394/PSIT-VIRTUAL-LABS) |
-| **P2P Book Exchange** | Web · Decentralized | Peer-to-peer book sharing platform | [Live](https://p2p-book-exchange.vercel.app/) · [Code](https://github.com/Akshat394/p2p-book-exchange-app) |
+<div align="center">
+  <img src="./assets/selected-work.svg" width="100%" alt="Selected Work — FlamEdge, AI-Avatar Portfolio, Deepfake Detector, SmartRetail360, BLT-CNN, ResumeGPT" />
+</div>
+
+<p align="center">
+  <sub>
+    <b>Repositories &amp; Live Demos:</b> &nbsp;
+    <a href="https://github.com/Akshat394/FlamEdge">FlamEdge</a> ·
+    <a href="https://github.com/Akshat394/AI-AVATAR-PORTFOLIO">AI-Avatar Portfolio</a> ·
+    <a href="https://github.com/Akshat394/DEEPFAKE-DETECTOR">Deepfake Detector</a> (<a href="https://ascii-deepfake-detection.netlify.app/">Live</a>) ·
+    <a href="https://github.com/Akshat394/resume-gpt">ResumeGPT</a> (<a href="https://resume-gpt-rosy.vercel.app/">Live</a>) ·
+    <a href="https://github.com/Akshat394/Pulsesenti_sentiment_analysis_dashboard">Pulsesenti</a> (<a href="https://pulsesenti-realtime-sentiment.netlify.app/">Live</a>) ·
+    <a href="https://github.com/Akshat394/PSIT-VIRTUAL-LABS">PSIT Virtual Labs</a> (<a href="https://psit-virtual-labs.netlify.app/">Live</a>) ·
+    <a href="https://github.com/Akshat394/p2p-book-exchange-app">P2P Book Exchange</a> (<a href="https://p2p-book-exchange.vercel.app/">Live</a>)
+  </sub>
+</p>
 
 <br/>
 
 ### Timeline
 
-| Year | Milestone |
-| :--- | :--- |
-| **2026** | **AI Engineer (R&D) @ Flam** — 3D/4D reconstruction, Gaussian Splatting & neural rendering · **R&D Intern @ Flam** — C++, OpenCV & app-less AR/XR pipelines |
-| **2025** | **ResumeGPT** goes live (LLMs + resume parsing) · **SmartCity360** built with Hadoop, Spark & MongoDB |
-| **2024** | **Deepfake Detection** with ASCII preprocessing (`98% F1`) |
-| **2023** | **FairPlay** launched in sports hackathon |
-| **2022** | **Air CTRL** — real-time gesture recognition with CNN + Flask |
+<div align="center">
+  <img src="./assets/timeline.svg" width="100%" alt="Milestone Timeline 2022 — 2026" />
+</div>
 
 <br/>
 

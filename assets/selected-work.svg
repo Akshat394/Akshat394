@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" fill="none">
+  <defs>
+    <clipPath id="sw-clip">
+      <rect x="0.5" y="0.5" width="1199" height="419" rx="12"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#sw-clip)">
+    <rect x="0" y="0" width="1200" height="420" fill="#09090B"/>
+
+    <!-- Top Header Strip -->
+    <line x1="0" y1="48" x2="1200" y2="48" stroke="#27272A" stroke-width="1"/>
+    <text x="36" y="29" fill="#A1A1AA" font-size="11" font-weight="600" letter-spacing="1.4" class="mono">SELECTED WORK  //  COMPUTER VISION, 3D/XR &amp; APPLIED AI</text>
+    <text x="1164" y="29" text-anchor="end" fill="#52525B" font-size="11" letter-spacing="1" class="mono">01 — 06</text>
+
+    <!-- Grid Hairlines (3 columns x 2 rows) -->
+    <line x1="400" y1="48" x2="400" y2="420" stroke="#27272A" stroke-width="1"/>
+    <line x1="800" y1="48" x2="800" y2="420" stroke="#27272A" stroke-width="1"/>
+    <line x1="0" y1="234" x2="1200" y2="234" stroke="#27272A" stroke-width="1"/>
+
+    <!-- ==================== 01: FlamEdge ==================== -->
+    <text x="36" y="82" fill="#FF4500" font-size="10.5" letter-spacing="1.2" class="mono">01  MOBILE CV &amp; GRAPHICS</text>
+    <text x="36" y="110" fill="#FAFAFA" font-size="17" font-weight="600" class="sans">FlamEdge</text>
+    <text x="36" y="136" fill="#A1A1AA" font-size="12.5" class="sans">Real-time Android edge detection &amp; processing</text>
+    <text x="36" y="155" fill="#A1A1AA" font-size="12.5" class="sans">pipeline with Camera2, JNI, and TypeScript</text>
+    <text x="36" y="174" fill="#A1A1AA" font-size="12.5" class="sans">web viewer.</text>
+    <text x="36" y="208" fill="#71717A" font-size="10.5" class="mono">C++  ·  OpenCV  ·  OpenGL ES 2.0  ·  TS</text>
+
+    <!-- ==================== 02: AI-AVATAR-PORTFOLIO ==================== -->
+    <text x="436" y="82" fill="#FF4500" font-size="10.5" letter-spacing="1.2" class="mono">02  3D WEBGL &amp; AI</text>
+    <text x="436" y="110" fill="#FAFAFA" font-size="17" font-weight="600" class="sans">AI-Avatar Portfolio</text>
+    <text x="436" y="136" fill="#A1A1AA" font-size="12.5" class="sans">Immersive interactive portfolio web app</text>
+    <text x="436" y="155" fill="#A1A1AA" font-size="12.5" class="sans">powered by an AI-driven 3D avatar system</text>
+    <text x="436" y="174" fill="#A1A1AA" font-size="12.5" class="sans">and real-time WebGL rendering.</text>
+    <text x="436" y="208" fill="#71717A" font-size="10.5" class="mono">WebGL  ·  3D Avatar  ·  TypeScript  ·  AI</text>
+
+    <!-- ==================== 03: Deepfake Detector ==================== -->
+    <text x="836" y="82" fill="#FF4500" font-size="10.5" letter-spacing="1.2" class="mono">03  VISION &amp; SECURITY  ·  98% F1</text>
+    <text x="836" y="110" fill="#FAFAFA" font-size="17" font-weight="600" class="sans">Deepfake Detector</text>
+    <text x="836" y="136" fill="#A1A1AA" font-size="12.5" class="sans">Dual-path deepfake detection framework</text>
+    <text x="836" y="155" fill="#A1A1AA" font-size="12.5" class="sans">combining ASCII preprocessing and temporal</text>
+    <text x="836" y="174" fill="#A1A1AA" font-size="12.5" class="sans">fusion for high-efficiency inference.</text>
+    <text x="836" y="208" fill="#71717A" font-size="10.5" class="mono">Python  ·  Computer Vision  ·  Temporal Fusion</text>
+
+    <!-- ==================== 04: SmartRetail360 ==================== -->
+    <text x="36" y="268" fill="#71717A" font-size="10.5" letter-spacing="1.2" class="mono">04  APPLIED AI &amp; LOGISTICS</text>
+    <text x="36" y="296" fill="#FAFAFA" font-size="17" font-weight="600" class="sans">SmartRetail360</text>
+    <text x="36" y="322" fill="#A1A1AA" font-size="12.5" class="sans">AI-driven supply chain orchestration with</text>
+    <text x="36" y="341" fill="#A1A1AA" font-size="12.5" class="sans">real-time demand forecasting and</text>
+    <text x="36" y="360" fill="#A1A1AA" font-size="12.5" class="sans">carbon-aware last-mile routing.</text>
+    <text x="36" y="394" fill="#71717A" font-size="10.5" class="mono">Forecasting  ·  Routing  ·  TypeScript  ·  ML</text>
+
+    <!-- ==================== 05: BLT-CNN Research ==================== -->
+    <text x="436" y="268" fill="#71717A" font-size="10.5" letter-spacing="1.2" class="mono">05  BIO-ML RESEARCH</text>
+    <text x="436" y="296" fill="#FAFAFA" font-size="17" font-weight="600" class="sans">BLT-CNN Hybrid Fusion</text>
+    <text x="436" y="322" fill="#A1A1AA" font-size="12.5" class="sans">Byte-level tokenization coupled with CNNs</text>
+    <text x="436" y="341" fill="#A1A1AA" font-size="12.5" class="sans">and entropy-guided dynamic patching for</text>
+    <text x="436" y="360" fill="#A1A1AA" font-size="12.5" class="sans">antibiotic resistance prediction.</text>
+    <text x="436" y="394" fill="#71717A" font-size="10.5" class="mono">PyTorch  ·  CNN  ·  Genomic Sequences</text>
+
+    <!-- ==================== 06: ResumeGPT ==================== -->
+    <text x="836" y="268" fill="#71717A" font-size="10.5" letter-spacing="1.2" class="mono">06  GENERATIVE AI &amp; LLMS</text>
+    <text x="836" y="296" fill="#FAFAFA" font-size="17" font-weight="600" class="sans">ResumeGPT</text>
+    <text x="836" y="322" fill="#A1A1AA" font-size="12.5" class="sans">AI-powered resume generation, structured</text>
+    <text x="836" y="341" fill="#A1A1AA" font-size="12.5" class="sans">parsing, and role-fit analysis built with</text>
+    <text x="836" y="360" fill="#A1A1AA" font-size="12.5" class="sans">Gemini and OpenAI.</text>
+    <text x="836" y="394" fill="#71717A" font-size="10.5" class="mono">Gemini  ·  OpenAI  ·  React  ·  Node.js</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="12" stroke="#27272A" stroke-width="1"/>
+</svg>
