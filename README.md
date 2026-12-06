@@ -1,23 +1,26 @@
-<!-- Spatial R&D Lab · GitHub Profile README for Akshat Trivedi (@Akshat394) -->
+<!-- Akshat Trivedi (@Akshat394) — Swiss Architectural GitHub Profile -->
 
 <div align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Akshat Trivedi — AI Engineer (R&D) @ Flam" />
+  <img src="./assets/hero-banner.svg" width="100%" alt="Akshat Trivedi — AI Engineer (R&D) at Flam" />
 </div>
 
 <br/>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/akshat-trived1/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=FF4500" alt="LinkedIn" />
   </a>
+  &nbsp;
   <a href="mailto:akshattrivedi394@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=FAFAFA" alt="Email" />
   </a>
+  &nbsp;
   <a href="https://leetcode.com/u/cannister2k22/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-18181B?style=flat-square&logo=leetcode&logoColor=FAFAFA" alt="LeetCode" />
   </a>
+  &nbsp;
   <a href="https://www.hackerrank.com/profile/2201640130012_IT" target="_blank">
-    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
+    <img src="https://img.shields.io/badge/HackerRank-18181B?style=flat-square&logo=hackerrank&logoColor=FAFAFA" alt="HackerRank" />
   </a>
 </div>
 
@@ -25,10 +28,8 @@
 
 <table>
   <tr>
-    <td width="160" align="center" valign="middle">
-      <img src="./github%20dp.jpg" width="132" alt="Akshat Trivedi" />
-      <br/>
-      <sub><b>Akshat Trivedi</b><br/>Bengaluru, India</sub>
+    <td width="150" align="center" valign="middle">
+      <img src="./github%20dp.jpg" width="124" alt="Akshat Trivedi" />
     </td>
     <td valign="middle">
       <p>
@@ -44,134 +45,80 @@
   </tr>
 </table>
 
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</div>
+<br/>
 
-## 🧭 R&D Experience @ Flam
+### Experience
 
 <div align="center">
-  <img src="./assets/experience-flam.svg" width="100%" alt="Flam R&D Experience Timeline" />
+  <img src="./assets/experience-flam.svg" width="100%" alt="Flam R&D Experience" />
 </div>
 
 <details>
-<summary><b>📋 Full Role Breakdown — AI Engineer (R&amp;D) &amp; Software Engineer (R&amp;D) Intern</b></summary>
+<summary>Role details — AI Engineer (R&amp;D) &amp; Software Engineer (R&amp;D) Intern at Flam</summary>
 
 <br/>
 
-### AI Engineer (R&D) · Full-time `Jun 2026 – Present`
-*Bengaluru, Karnataka, India · On-site*
-
-- Developing and deploying AI-powered products across **computer vision, generative AI, and immersive AR/XR experiences**.
+**AI Engineer (R&D) · Full-time** (`Jun 2026 – Present` · Bengaluru, India · On-site)
+- Developing and deploying AI-powered products across computer vision, generative AI, and immersive AR/XR experiences.
 - Building scalable machine learning pipelines, real-time inference systems, and multimodal AI solutions for production environments.
-- Working on advanced computer vision challenges including **3D/4D reconstruction, scene understanding, tracking, and spatial intelligence**.
+- Working on advanced computer vision challenges including 3D/4D reconstruction, scene understanding, tracking, and spatial intelligence.
 - Collaborating with cross-functional product, engineering, and research teams to transform cutting-edge ideas into customer-facing features.
 - Designing, evaluating, and optimizing AI models with a focus on performance, reliability, and real-world deployment.
 - Contributing to the research, prototyping, and development of next-generation AI-native content creation and interaction technologies.
 - Driving experimentation, rapid iteration, and technical innovation across the company's AI and XR ecosystem.
 
-### Software Engineer (R&D) Intern · Internship `Jan 2026 – Jun 2026 · 6 mos`
-*App-less AR & Mixed Reality Infrastructure*
-
-- **Prototyping & Core Systems:** Prototyped computer vision and AR/XR concepts across **Android, iOS, and Web**; implemented performance-critical **C++** components for vision and graphics pipelines.
-- **Applied Math & Rendering:** Experimented with geometry, linear algebra, and matrix-based transformations for real-time systems and low-latency rendering under strict performance constraints.
-- **SDK Integration:** Collaborated with engineers to validate ideas, test algorithms, and integrate prototypes into SDK-ready workflows.
-- **Tech & Focus:** C++, Computer Vision, Applied Mathematics, OpenCV, Graphics Pipelines, Real-Time Processing, Rapid R&D Prototyping.
+**Software Engineer (R&D) Intern · Internship** (`Jan 2026 – Jun 2026 · 6 mos`)
+- Prototyped computer vision and AR/XR concepts across Android, iOS, and Web for next-generation app-less AR infrastructure.
+- Implemented performance-critical C++ and OpenCV components for vision and graphics pipelines.
+- Experimented with geometry, linear algebra, and matrix-based transformations for real-time, low-latency rendering under strict performance constraints.
+- Collaborated with engineers to validate ideas, test algorithms, and integrate prototypes into SDK-ready workflows.
 
 </details>
 
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</div>
+<br/>
 
-## 🔬 Core Research & Engineering Pillars
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 3D/4D &amp; Neural Rendering</h3>
-      <p>Exploring <b>Gaussian Splatting</b>, dynamic 3D/4D scene reconstruction, spatial intelligence, and neural rendering pipelines built for real-time interactive XR.</p>
-      <code>Gaussian Splatting</code> · <code>3D/4D Vision</code> · <code>Scene Understanding</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ Real-Time CV &amp; C++ Systems</h3>
-      <p>Engineering low-latency computer vision, tracking, and graphics pipelines with performance-critical <b>C++</b>, OpenCV, and applied linear algebra.</p>
-      <code>C++</code> · <code>OpenCV</code> · <code>Linear Algebra</code> · <code>AR/XR SDKs</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 Applied ML &amp; Multimodal AI</h3>
-      <p>Building scalable inference systems, generative AI workflows, hybrid CNNs (BLT-CNN), and ASCII-optimized deepfake &amp; anomaly detection.</p>
-      <code>PyTorch / TF</code> · <code>Multimodal AI</code> · <code>LLMs</code> · <code>Inference</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛠 Full-Stack &amp; Data Systems</h3>
-      <p>Shipping end-to-end products and distributed data pipelines across React, TypeScript, Node.js, Python, Spark, Hadoop, Kafka, and Docker.</p>
-      <code>TypeScript</code> · <code>React</code> · <code>Python</code> · <code>Spark / Kafka</code>
-    </td>
-  </tr>
-</table>
+### System Architecture
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/spatial-telemetry.svg" width="100%" alt="Spatial R&D System Architecture" />
 </div>
 
-## 🚀 Showcase Wall
+<br/>
+
+### Selected Work
 
 | Project | Domain | Summary | Links |
 | :--- | :--- | :--- | :--- |
-| **SmartRetail360** | `Applied AI · Supply Chain` | AI-driven supply chain with real-time demand forecasts & carbon-aware routing | *Active R&D* |
-| **BLT-CNN Research** | `Bio-ML · Hybrid Fusion` | Hybrid fusion architecture for Antibiotic Resistance Prediction | *Research* |
-| **Deepfake Detector** | `Computer Vision · Security` | ASCII-optimized deepfake detection system (`98% F1`) | [🌐 Live](https://ascii-deepfake-detection.netlify.app/) · [📦 Repo](https://github.com/Akshat394/DEEPFAKE-DETECTOR) |
-| **ResumeGPT** | `GenAI · LLMs` | AI-powered resume generation & analysis using Gemini + OpenAI | [🌐 Live](https://resume-gpt-rosy.vercel.app/) · [📦 Repo](https://github.com/Akshat394/resume-gpt) |
-| **Sentiment AI Anomaly** | `NLP · Real-Time` | Real-time sentiment analysis & anomaly detection dashboard | [🌐 Live](https://pulsesenti-realtime-sentiment.netlify.app/) · [📦 Repo](https://github.com/Akshat394/Pulsesenti_sentiment_analysis_dashboard) |
-| **PSIT Virtual LABS** | `EdTech · Full-Stack` | Interactive virtual laboratory platform for PSIT students | [🌐 Live](https://psit-virtual-labs.netlify.app/) · [📦 Repo](https://github.com/Akshat394/PSIT-VIRTUAL-LABS) |
-| **P2P Book Exchange** | `Web · Decentralized` | Peer-to-peer decentralized book sharing platform | [🌐 Live](https://p2p-book-exchange.vercel.app/) · [📦 Repo](https://github.com/Akshat394/p2p-book-exchange-app) |
+| **SmartRetail360** | Applied AI · Supply Chain | Real-time demand forecasting & carbon-aware routing | — |
+| **BLT-CNN Research** | Bio-ML · Hybrid Fusion | Hybrid fusion architecture for antibiotic resistance prediction | — |
+| **Deepfake Detector** | Computer Vision | ASCII-optimized deepfake detection system (`98% F1`) | [Live](https://ascii-deepfake-detection.netlify.app/) · [Code](https://github.com/Akshat394/DEEPFAKE-DETECTOR) |
+| **ResumeGPT** | Generative AI · LLMs | Resume generation & analysis powered by Gemini and OpenAI | [Live](https://resume-gpt-rosy.vercel.app/) · [Code](https://github.com/Akshat394/resume-gpt) |
+| **Sentiment AI Anomaly** | NLP · Real-Time | Real-time sentiment analysis and anomaly detection dashboard | [Live](https://pulsesenti-realtime-sentiment.netlify.app/) · [Code](https://github.com/Akshat394/Pulsesenti_sentiment_analysis_dashboard) |
+| **PSIT Virtual LABS** | EdTech · Full-Stack | Interactive virtual laboratory platform for PSIT students | [Live](https://psit-virtual-labs.netlify.app/) · [Code](https://github.com/Akshat394/PSIT-VIRTUAL-LABS) |
+| **P2P Book Exchange** | Web · Decentralized | Peer-to-peer book sharing platform | [Live](https://p2p-book-exchange.vercel.app/) · [Code](https://github.com/Akshat394/p2p-book-exchange-app) |
 
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</div>
+<br/>
 
-## 🗓️ Milestone Timeline
+### Timeline
 
-```yaml
-2026:
-  - 🧠 Promoted to AI Engineer (R&D) @ Flam — 3D/4D reconstruction, Gaussian Splatting & neural rendering
-  - ⚡ Joined Flam R&D as Software Engineer Intern — C++, OpenCV & app-less AR/XR pipelines
-2025:
-  - 🚀 ResumeGPT goes live (Gemini + OpenAI + Resume Parsing)
-  - 🌆 SmartCity360 built with Hadoop, Spark & MongoDB
-2024:
-  - 🧪 Deepfake Detection with ASCII preprocessing (98% F1)
-2023:
-  - 🎮 FairPlay launched in sports hackathon
-2022:
-  - ✋ Air CTRL: Real-time gesture recognition with CNN + Flask
-```
+| Year | Milestone |
+| :--- | :--- |
+| **2026** | **AI Engineer (R&D) @ Flam** — 3D/4D reconstruction, Gaussian Splatting & neural rendering · **R&D Intern @ Flam** — C++, OpenCV & app-less AR/XR pipelines |
+| **2025** | **ResumeGPT** goes live (LLMs + resume parsing) · **SmartCity360** built with Hadoop, Spark & MongoDB |
+| **2024** | **Deepfake Detection** with ASCII preprocessing (`98% F1`) |
+| **2023** | **FairPlay** launched in sports hackathon |
+| **2022** | **Air CTRL** — real-time gesture recognition with CNN + Flask |
 
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</div>
+<br/>
 
-## 🛠 Tech Stack & Ecosystem
+### Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,ts,js,java,go,react,nodejs,flask,tensorflow,opencv,mongodb,redis,hadoop,kafka,docker,git,github,azure,graphql,html,css,vscode,pycharm,androidstudio,nginx&theme=dark&perline=14" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,pytorch,tensorflow,opencv,cmake,linux,ts,js,react,nextjs,tailwind,nodejs,flask,fastapi,java,go,graphql,html,css,mongodb,redis,hadoop,kafka,docker,aws,gcp,azure,nginx,git,github,vscode,pycharm,androidstudio&theme=dark&perline=12" alt="Tech Stack" />
 </p>
-
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</div>
-
-## 🛰️ Spatial R&D Observatory
 
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
-
-<div align="center">
-  <img src="./assets/spatial-telemetry.svg" width="100%" alt="Spatial R&amp;D Observatory — Real-Time 3DGS &amp; CV/XR Pipeline" />
-</div>
 
 <br/>
 

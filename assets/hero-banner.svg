@@ -1,231 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
   <defs>
-    <!-- Background & Surface Gradients -->
-    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#060A13"/>
-      <stop offset="50%" stop-color="#0B1222"/>
-      <stop offset="100%" stop-color="#080E1B"/>
-    </linearGradient>
-
-    <radialGradient id="glow-cyan" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="glow-indigo" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.28"/>
-      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="glow-emerald" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.26"/>
-      <stop offset="65%" stop-color="#34D399" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
-    </radialGradient>
-
-    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="50%" stop-color="#818CF8"/>
-      <stop offset="100%" stop-color="#34D399"/>
-    </linearGradient>
-
-    <linearGradient id="border-grad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.25"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0.45"/>
-    </linearGradient>
-
-    <linearGradient id="name-grad" x1="0" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="65%" stop-color="#E0F2FE"/>
-      <stop offset="100%" stop-color="#7DD3FC"/>
-    </linearGradient>
-
-    <!-- Gaussian Splat Ellipses -->
-    <radialGradient id="splat-cyan" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.95"/>
-      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="splat-indigo" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#C7D2FE" stop-opacity="0.95"/>
-      <stop offset="45%" stop-color="#818CF8" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="splat-emerald" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#A7F3D0" stop-opacity="0.95"/>
-      <stop offset="45%" stop-color="#34D399" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
-    </radialGradient>
-
-    <clipPath id="card-clip">
-      <rect x="1" y="1" width="1198" height="358" rx="18"/>
+    <clipPath id="hero-clip">
+      <rect x="0.5" y="0.5" width="1199" height="319" rx="12"/>
     </clipPath>
-
     <style>
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
-      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
 
-      @keyframes pulse {
-        0%, 100% { opacity: 1; transform: scale(1); }
-        50% { opacity: 0.45; transform: scale(0.88); }
-      }
-      @keyframes floatSlow {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-7px); }
-      }
-      @keyframes floatAlt {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(6px); }
-      }
-      @keyframes orbitSpin {
+      @keyframes slowRotate {
         from { transform: rotate(0deg); }
         to { transform: rotate(360deg); }
       }
-      @keyframes orbitSpinRev {
+      @keyframes slowRotateRev {
         from { transform: rotate(360deg); }
         to { transform: rotate(0deg); }
       }
-      @keyframes scanMove {
-        0% { transform: translateY(-130px); opacity: 0; }
-        20% { opacity: 0.55; }
-        80% { opacity: 0.55; }
-        100% { transform: translateY(130px); opacity: 0; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
       }
 
-      .pulse-dot { transform-origin: 54px 48px; animation: pulse 2.4s ease-in-out infinite; }
-      .float-1 { animation: floatSlow 5.5s ease-in-out infinite; }
-      .float-2 { animation: floatAlt 6.4s ease-in-out infinite; }
-      .orbit-1 { transform-origin: 960px 180px; animation: orbitSpin 28s linear infinite; }
-      .orbit-2 { transform-origin: 960px 180px; animation: orbitSpinRev 22s linear infinite; }
-      .scan-line { animation: scanMove 4.5s ease-in-out infinite; }
+      .rot-cw { transform-origin: 960px 160px; animation: slowRotate 48s linear infinite; }
+      .rot-ccw { transform-origin: 960px 160px; animation: slowRotateRev 36s linear infinite; }
+      .live-dot { animation: pulseDot 2.4s ease-in-out infinite; }
     </style>
   </defs>
 
-  <!-- Main Card Surface -->
-  <g clip-path="url(#card-clip)">
-    <rect x="0" y="0" width="1200" height="360" fill="url(#bg-grad)"/>
+  <g clip-path="url(#hero-clip)">
+    <!-- Pure Architectural Zinc Canvas -->
+    <rect x="0" y="0" width="1200" height="320" fill="#09090B"/>
 
-    <!-- Ambient Glows -->
-    <circle cx="960" cy="180" r="240" fill="url(#glow-cyan)"/>
-    <circle cx="840" cy="110" r="180" fill="url(#glow-indigo)"/>
-    <circle cx="1050" cy="260" r="170" fill="url(#glow-emerald)"/>
-    <circle cx="160" cy="320" r="210" fill="url(#glow-indigo)"/>
-
-    <!-- Subtle Perspective Spatial Grid -->
-    <g stroke="#1E293B" stroke-width="1" opacity="0.5">
-      <line x1="0" y1="60" x2="1200" y2="60"/>
-      <line x1="0" y1="120" x2="1200" y2="120"/>
-      <line x1="0" y1="180" x2="1200" y2="180"/>
-      <line x1="0" y1="240" x2="1200" y2="240"/>
-      <line x1="0" y1="300" x2="1200" y2="300"/>
-      <line x1="150" y1="0" x2="150" y2="360"/>
-      <line x1="300" y1="0" x2="300" y2="360"/>
-      <line x1="450" y1="0" x2="450" y2="360"/>
-      <line x1="600" y1="0" x2="600" y2="360"/>
-      <line x1="750" y1="0" x2="750" y2="360"/>
-      <line x1="900" y1="0" x2="900" y2="360"/>
-      <line x1="1050" y1="0" x2="1050" y2="360"/>
+    <!-- Minimal Swiss Hairline Grid -->
+    <g stroke="#18181B" stroke-width="1">
+      <line x1="720" y1="0" x2="720" y2="320"/>
+      <line x1="0" y1="64" x2="1200" y2="64"/>
+      <line x1="0" y1="256" x2="1200" y2="256"/>
     </g>
 
-    <!-- HUD Corner Brackets -->
-    <g stroke="#38BDF8" stroke-width="1.5" opacity="0.55">
-      <path d="M 22 40 L 22 22 L 40 22"/>
-      <path d="M 1160 22 L 1178 22 L 1178 40"/>
-      <path d="M 22 320 L 22 338 L 40 338"/>
-      <path d="M 1160 338 L 1178 338 L 1178 320"/>
-    </g>
+    <!-- Top Metadata Row -->
+    <circle cx="48" cy="34" r="3.5" fill="#FF4500" class="live-dot"/>
+    <text x="62" y="38" fill="#A1A1AA" font-size="11" font-weight="500" letter-spacing="1.6" class="mono">AKSHAT394  ·  BENGALURU, IN  ·  R&amp;D</text>
+    <text x="1152" y="38" text-anchor="end" fill="#52525B" font-size="11" letter-spacing="1.2" class="mono">SPATIAL COMPUTING &amp; APPLIED AI</text>
 
-    <!-- Status Pill -->
-    <rect x="42" y="34" width="430" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-    <circle cx="58" cy="48" r="4" fill="#34D399" class="pulse-dot"/>
-    <text x="72" y="52" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1.2" class="mono">R&amp;D LAB · BENGALURU, IN · SPATIAL AI &amp; XR</text>
+    <!-- Main Editorial Masthead -->
+    <text x="48" y="132" fill="#FAFAFA" font-size="56" font-weight="700" letter-spacing="-2" class="sans">Akshat Trivedi</text>
+    <text x="50" y="168" fill="#A1A1AA" font-size="17" font-weight="400" letter-spacing="-0.2" class="sans">
+      AI Engineer (R&amp;D) at <tspan fill="#FAFAFA" font-weight="600">Flam</tspan> — 3D/4D Reconstruction, Gaussian Splatting &amp; Neural Rendering
+    </text>
 
-    <!-- Hero Typography -->
-    <text x="42" y="128" fill="url(#name-grad)" font-size="54" font-weight="800" letter-spacing="-1.2" class="sans">Akshat Trivedi</text>
-    <text x="44" y="160" fill="#38BDF8" font-size="17" font-weight="600" letter-spacing="0.4" class="mono">AI Engineer (R&amp;D) @ Flam  ·  @Akshat394</text>
+    <!-- Single Surgical Accent Line -->
+    <rect x="50" y="192" width="48" height="2" fill="#FF4500"/>
 
-    <!-- Accent Rule -->
-    <rect x="44" y="178" width="140" height="3" rx="1.5" fill="url(#accent-line)"/>
+    <!-- Thesis Statement -->
+    <text x="50" y="226" fill="#71717A" font-size="14.5" font-weight="400" class="sans">
+      Building computer vision and machine learning systems that move beyond research papers into production.
+    </text>
 
-    <!-- Bio Tagline -->
-    <text x="44" y="214" fill="#CBD5E1" font-size="16" font-weight="400" class="sans">Exploring 3D/4D reconstruction, Gaussian Splatting &amp; neural rendering.</text>
-    <text x="44" y="238" fill="#94A3B8" font-size="15" font-weight="400" class="sans">Building real-time computer vision &amp; applied AI beyond research papers.</text>
+    <!-- Bottom Index Strip -->
+    <text x="50" y="292" fill="#52525B" font-size="11" letter-spacing="1" class="mono">FOCUS</text>
+    <text x="116" y="292" fill="#D4D4D8" font-size="11.5" class="mono">3D/4D Vision  /  C++ &amp; OpenCV  /  Neural Rendering  /  Multimodal AI</text>
 
-    <!-- Domain Pills -->
-    <g transform="translate(44, 268)">
-      <rect x="0" y="0" width="152" height="30" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
-      <text x="76" y="19" text-anchor="middle" fill="#E0F2FE" font-size="12" font-weight="600" class="mono">3D/4D Reconstruction</text>
-
-      <rect x="164" y="0" width="146" height="30" rx="8" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.4"/>
-      <text x="237" y="19" text-anchor="middle" fill="#E0E7FF" font-size="12" font-weight="600" class="mono">Gaussian Splatting</text>
-
-      <rect x="322" y="0" width="128" height="30" rx="8" fill="#0F172A" stroke="#34D399" stroke-opacity="0.4"/>
-      <text x="386" y="19" text-anchor="middle" fill="#D1FAE5" font-size="12" font-weight="600" class="mono">Real-Time CV/XR</text>
-
-      <rect x="462" y="0" width="118" height="30" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
-      <text x="521" y="19" text-anchor="middle" fill="#E0F2FE" font-size="12" font-weight="600" class="mono">Multimodal AI</text>
-    </g>
-
-    <!-- Right-Side 3D Gaussian Splatting & Camera Frustum Visualization -->
+    <!-- Right Panel: Crisp Mathematical 3D Epipolar & Gaussian Projection -->
     <g>
-      <!-- Outer Telemetry Rings -->
-      <circle cx="960" cy="180" r="126" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 6"/>
-      <g class="orbit-1">
-        <circle cx="960" cy="180" r="106" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="22 14 6 14"/>
-        <circle cx="1066" cy="180" r="3.5" fill="#38BDF8"/>
-        <circle cx="854" cy="180" r="2.5" fill="#34D399"/>
+      <!-- Outer Coordinate Circle -->
+      <circle cx="960" cy="160" r="108" stroke="#27272A" stroke-width="1"/>
+      <circle cx="960" cy="160" r="68" stroke="#1F1F23" stroke-width="1" stroke-dasharray="2 4"/>
+
+      <!-- Crosshairs -->
+      <line x1="820" y1="160" x2="1100" y2="160" stroke="#1F1F23" stroke-width="1"/>
+      <line x1="960" y1="20" x2="960" y2="300" stroke="#1F1F23" stroke-width="1"/>
+
+      <!-- Rotating Geometric Projection Rings -->
+      <g class="rot-cw">
+        <ellipse cx="960" cy="160" rx="96" ry="34" transform="rotate(-28 960 160)" stroke="#3F3F46" stroke-width="1"/>
+        <circle cx="1044" cy="115" r="2.5" fill="#FF4500"/>
       </g>
-      <g class="orbit-2">
-        <ellipse cx="960" cy="180" rx="118" ry="52" transform="rotate(-24 960 180)" stroke="#818CF8" stroke-opacity="0.38" stroke-width="1.1" stroke-dasharray="10 8"/>
-        <ellipse cx="960" cy="180" rx="118" ry="52" transform="rotate(28 960 180)" stroke="#34D399" stroke-opacity="0.28" stroke-width="1"/>
+      <g class="rot-ccw">
+        <ellipse cx="960" cy="160" rx="96" ry="34" transform="rotate(32 960 160)" stroke="#27272A" stroke-width="1"/>
+        <circle cx="878" cy="110" r="2" fill="#FAFAFA"/>
       </g>
 
-      <!-- Wireframe Polyhedron Core -->
-      <g stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1">
-        <polygon points="960,104 1028,152 1002,232 918,232 892,152" fill="none"/>
-        <line x1="960" y1="104" x2="960" y2="180"/>
-        <line x1="1028" y1="152" x2="960" y2="180"/>
-        <line x1="1002" y1="232" x2="960" y2="180"/>
-        <line x1="918" y1="232" x2="960" y2="180"/>
-        <line x1="892" y1="152" x2="960" y2="180"/>
+      <!-- Crisp Wireframe Cube / Frustum Projection -->
+      <g stroke="#71717A" stroke-width="1">
+        <polygon points="960,96 1016,128 1016,192 960,224 904,192 904,128" fill="none"/>
+        <line x1="960" y1="96" x2="960" y2="160"/>
+        <line x1="1016" y1="192" x2="960" y2="160"/>
+        <line x1="904" y1="192" x2="960" y2="160"/>
       </g>
 
-      <!-- Anisotropic 3D Gaussian Splats (Cluster 1) -->
-      <g class="float-1">
-        <ellipse cx="960" cy="180" rx="36" ry="18" transform="rotate(-18 960 180)" fill="url(#splat-cyan)"/>
-        <ellipse cx="928" cy="154" rx="26" ry="12" transform="rotate(32 928 154)" fill="url(#splat-indigo)"/>
-        <ellipse cx="994" cy="158" rx="22" ry="10" transform="rotate(-38 994 158)" fill="url(#splat-emerald)"/>
-        <ellipse cx="988" cy="208" rx="28" ry="13" transform="rotate(20 988 208)" fill="url(#splat-cyan)"/>
-        <ellipse cx="932" cy="204" rx="20" ry="9" transform="rotate(-28 932 204)" fill="url(#splat-emerald)"/>
-        <ellipse cx="960" cy="134" rx="18" ry="8" transform="rotate(10 960 134)" fill="url(#splat-cyan)"/>
-        <ellipse cx="962" cy="226" rx="19" ry="8" transform="rotate(-12 962 226)" fill="url(#splat-indigo)"/>
-      </g>
-
-      <!-- Floating Point Cloud Nodes (Cluster 2) -->
-      <g class="float-2">
-        <circle cx="905" cy="126" r="2.2" fill="#7DD3FC"/>
-        <circle cx="1018" cy="132" r="2" fill="#A7F3D0"/>
-        <circle cx="1032" cy="196" r="2.4" fill="#C7D2FE"/>
-        <circle cx="888" cy="192" r="2" fill="#7DD3FC"/>
-        <circle cx="960" cy="96" r="2.5" fill="#34D399"/>
-        <circle cx="960" cy="264" r="2.2" fill="#818CF8"/>
-        <circle cx="868" cy="164" r="1.8" fill="#38BDF8"/>
-        <circle cx="1050" cy="168" r="1.8" fill="#34D399"/>
-      </g>
-
-      <!-- Horizontal Spatial Scan Line -->
-      <line x1="840" y1="180" x2="1080" y2="180" stroke="url(#accent-line)" stroke-width="1.2" class="scan-line"/>
-
-      <!-- Camera Frustum Reticle (Bottom Right Telemetry) -->
-      <g transform="translate(868, 308)">
-        <text x="0" y="0" fill="#64748B" font-size="10.5" letter-spacing="1" class="mono">GAUSSIAN_SPLAT_FIELD :: FPS_RT :: CV_PIPELINE</text>
-      </g>
+      <!-- Principal Point -->
+      <circle cx="960" cy="160" r="3" fill="#FF4500"/>
+      <text x="960" y="292" text-anchor="middle" fill="#52525B" font-size="10" letter-spacing="1.4" class="mono">R³ → ℝ²  PROJECTION</text>
     </g>
   </g>
 
-  <!-- Crisp Outer Border -->
-  <rect x="1" y="1" width="1198" height="358" rx="18" stroke="url(#border-grad)" stroke-width="1.2"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="12" stroke="#27272A" stroke-width="1"/>
 </svg>

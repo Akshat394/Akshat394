@@ -1,78 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" fill="none">
   <defs>
-    <linearGradient id="exp-bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#080D18"/>
-      <stop offset="100%" stop-color="#0D1526"/>
-    </linearGradient>
-    <linearGradient id="exp-border" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0.35"/>
-    </linearGradient>
-    <linearGradient id="timeline-grad" x1="0" y1="90" x2="0" y2="295" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#34D399"/>
-      <stop offset="50%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#818CF8"/>
-    </linearGradient>
     <style>
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
-      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-      @keyframes beacon {
-        0%, 100% { r: 7; opacity: 0.35; }
-        50% { r: 12; opacity: 0; }
-      }
-      .ring-pulse { animation: beacon 2.4s ease-out infinite; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="1198" height="338" rx="16" fill="url(#exp-bg)" stroke="url(#exp-border)" stroke-width="1.2"/>
+  <rect x="0.5" y="0.5" width="1199" height="309" rx="12" fill="#09090B" stroke="#27272A" stroke-width="1"/>
 
-  <!-- Header Bar -->
-  <rect x="28" y="24" width="1144" height="44" rx="10" fill="#0F172A" stroke="#1E293B"/>
-  <circle cx="48" cy="46" r="6" fill="#38BDF8" fill-opacity="0.2" stroke="#38BDF8" stroke-width="1.5"/>
-  <text x="66" y="51" fill="#F8FAFC" font-size="16" font-weight="700" class="sans">Flam · R&amp;D Engineering</text>
-  <text x="275" y="51" fill="#64748B" font-size="13" class="mono">|  1 yr  ·  Bengaluru, Karnataka, India  ·  On-site</text>
-  <rect x="1032" y="33" width="124" height="26" rx="13" fill="#064E3B" fill-opacity="0.45" stroke="#34D399" stroke-opacity="0.5"/>
-  <text x="1094" y="50" text-anchor="middle" fill="#6EE7B7" font-size="11.5" font-weight="600" class="mono">ACTIVE · R&amp;D</text>
+  <!-- Top Header Strip -->
+  <line x1="0" y1="54" x2="1200" y2="54" stroke="#27272A" stroke-width="1"/>
+  <rect x="44" y="21" width="10" height="10" rx="2" fill="#FF4500"/>
+  <text x="66" y="31" fill="#FAFAFA" font-size="14" font-weight="600" class="sans">Flam</text>
+  <text x="112" y="31" fill="#71717A" font-size="12" class="mono">·  1 yr  ·  Bengaluru, Karnataka, India  ·  On-site</text>
+  <text x="1156" y="31" text-anchor="end" fill="#71717A" font-size="11" letter-spacing="1" class="mono">R&amp;D ENGINEERING</text>
 
-  <!-- Vertical Timeline Spine -->
-  <line x1="56" y1="108" x2="56" y2="275" stroke="url(#timeline-grad)" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- Vertical Spine -->
+  <line x1="49" y1="92" x2="49" y2="218" stroke="#27272A" stroke-width="1.5"/>
 
   <!-- Role 1: AI Engineer (R&D) -->
-  <circle cx="56" cy="108" r="7" fill="#34D399" class="ring-pulse"/>
-  <circle cx="56" cy="108" r="6" fill="#080D18" stroke="#34D399" stroke-width="2.5"/>
+  <circle cx="49" cy="92" r="4.5" fill="#FF4500"/>
+  <text x="74" y="96" fill="#FAFAFA" font-size="16" font-weight="600" class="sans">AI Engineer (R&amp;D)</text>
+  <text x="232" y="96" fill="#71717A" font-size="12" class="mono">Full-time</text>
+  <text x="1156" y="96" text-anchor="end" fill="#A1A1AA" font-size="12" class="mono">Jun 2026 – Present</text>
 
-  <text x="84" y="112" fill="#F8FAFC" font-size="17" font-weight="700" class="sans">AI Engineer (R&amp;D)</text>
-  <rect x="256" y="96" width="84" height="22" rx="6" fill="#1E293B"/>
-  <text x="298" y="111" text-anchor="middle" fill="#34D399" font-size="11" font-weight="600" class="mono">Full-time</text>
-  <text x="1164" y="112" text-anchor="end" fill="#94A3B8" font-size="13" class="mono">Jun 2026 – Present</text>
+  <text x="74" y="122" fill="#A1A1AA" font-size="13.5" class="sans">3D/4D reconstruction, Gaussian Splatting, neural rendering, scene understanding, and spatial intelligence.</text>
+  <text x="74" y="144" fill="#71717A" font-size="13" class="sans">Scalable ML pipelines, real-time inference, and multimodal AI solutions for production AR/XR experiences.</text>
 
-  <text x="84" y="138" fill="#CBD5E1" font-size="13.5" class="sans">• 3D/4D reconstruction, Gaussian Splatting, neural rendering, scene understanding &amp; spatial intelligence.</text>
-  <text x="84" y="160" fill="#94A3B8" font-size="13.5" class="sans">• Scalable ML pipelines, real-time inference, generative &amp; multimodal AI for production AR/XR experiences.</text>
-
-  <!-- Role 1 Tags -->
-  <g transform="translate(84, 174)">
-    <rect x="0" y="0" width="142" height="22" rx="5" fill="#0F172A" stroke="#334155"/>
-    <text x="71" y="15" text-anchor="middle" fill="#7DD3FC" font-size="11" class="mono">3D/4D Reconstruction</text>
-    <rect x="150" y="0" width="132" height="22" rx="5" fill="#0F172A" stroke="#334155"/>
-    <text x="216" y="15" text-anchor="middle" fill="#C7D2FE" font-size="11" class="mono">Neural Rendering</text>
-    <rect x="290" y="0" width="142" height="22" rx="5" fill="#0F172A" stroke="#334155"/>
-    <text x="361" y="15" text-anchor="middle" fill="#6EE7B7" font-size="11" class="mono">Real-Time Inference</text>
-    <rect x="440" y="0" width="118" height="22" rx="5" fill="#0F172A" stroke="#334155"/>
-    <text x="499" y="15" text-anchor="middle" fill="#7DD3FC" font-size="11" class="mono">Multimodal AI</text>
-  </g>
-
-  <!-- Subtle Separator -->
-  <line x1="84" y1="214" x2="1164" y2="214" stroke="#1E293B" stroke-width="1"/>
+  <!-- Hairline Divider -->
+  <line x1="74" y1="172" x2="1156" y2="172" stroke="#18181B" stroke-width="1"/>
 
   <!-- Role 2: Software Engineer (R&D) Intern -->
-  <circle cx="56" cy="242" r="5.5" fill="#080D18" stroke="#818CF8" stroke-width="2.5"/>
+  <circle cx="49" cy="210" r="4.5" fill="#09090B" stroke="#71717A" stroke-width="1.8"/>
+  <text x="74" y="214" fill="#E4E4E7" font-size="15.5" font-weight="600" class="sans">Software Engineer (R&amp;D) Intern</text>
+  <text x="322" y="214" fill="#71717A" font-size="12" class="mono">Internship</text>
+  <text x="1156" y="214" text-anchor="end" fill="#71717A" font-size="12" class="mono">Jan 2026 – Jun 2026  ·  6 mos</text>
 
-  <text x="84" y="246" fill="#E2E8F0" font-size="16" font-weight="700" class="sans">Software Engineer (R&amp;D) Intern</text>
-  <rect x="352" y="230" width="88" height="22" rx="6" fill="#1E293B"/>
-  <text x="396" y="245" text-anchor="middle" fill="#A5B4FC" font-size="11" font-weight="600" class="mono">Internship</text>
-  <text x="1164" y="246" text-anchor="end" fill="#94A3B8" font-size="13" class="mono">Jan 2026 – Jun 2026 · 6 mos</text>
-
-  <text x="84" y="272" fill="#CBD5E1" font-size="13.5" class="sans">• Built performance-critical C++ &amp; OpenCV components for next-gen app-less AR/XR &amp; graphics pipelines.</text>
-  <text x="84" y="294" fill="#94A3B8" font-size="13.5" class="sans">• Applied geometry, linear algebra &amp; low-latency rendering across Android, iOS, and Web SDK workflows.</text>
+  <text x="74" y="240" fill="#A1A1AA" font-size="13.5" class="sans">Performance-critical C++ &amp; OpenCV components for next-generation app-less AR and mixed reality infrastructure.</text>
+  <text x="74" y="262" fill="#71717A" font-size="13" class="sans">Applied geometry, linear algebra, and low-latency rendering across Android, iOS, and Web SDK workflows.</text>
 </svg>
