@@ -77,6 +77,14 @@
 
 <br/>
 
+### Spatial Computing & Neural Rendering
+
+<div align="center">
+  <img src="./assets/gaussian-4d-study.svg" width="100%" alt="Gaussian Splatting, 3D Multi-View Reconstruction, and 4D Spatio-Temporal Deformation" />
+</div>
+
+<br/>
+
 ### System Architecture
 
 <div align="center">
