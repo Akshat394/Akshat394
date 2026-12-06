@@ -164,26 +164,13 @@
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-## 📊 Engineering Telemetry
+## 🛰️ Spatial R&D Observatory
 
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Akshat394&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1222&title_color=38BDF8&icon_color=34D399" width="49%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshat394&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1222&title_color=38BDF8" width="49%" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Akshat394&theme=tokyo-night&hide_border=true&area=true&bg_color=0B1222&color=38BDF8&line=818CF8&point=34D399" width="100%" alt="Contribution Activity Graph" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Akshat394&theme=tokyonight&no-bg=true&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
+  <img src="./assets/spatial-telemetry.svg" width="100%" alt="Spatial R&amp;D Observatory — Real-Time 3DGS &amp; CV/XR Pipeline" />
 </div>
 
 <br/>
